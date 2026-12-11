@@ -15,5 +15,4 @@ An addon for **Ripples of the Past** (NeoForge 1.21.1) that gives ordinary mobs 
 ## Requirements
 
 - Minecraft 1.21.1 / NeoForge 21.1.265
-- Ripples of the Past 0.4.0.1b or newer
-- Optional: Ripples of the Past — Steel Ball Run (for Spin)
+
