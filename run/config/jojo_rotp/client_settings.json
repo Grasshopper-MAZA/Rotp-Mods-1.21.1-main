@@ -1,0 +1,27 @@
+{
+  "abilitySelectionWheel": false,
+  "resolveShaders": true,
+  "rmbVanillaPriority": true,
+  "standAimMarker": false,
+  "standAura": false,
+  "standMotionTilt": true,
+  "standStatsInvertBnW": false,
+  "standStatsTranslucency": 0.75,
+  "thirdPersonHamonAura": true,
+  "toggleDisableHotbars": false,
+  "toggleKeybind_standBreaksBlocks": "key.keyboard.unknown",
+  "toggleKeybind_standMovesBeyondEffRange": "key.keyboard.unknown",
+  "toggleKeybind_standPicksUpItems": "key.keyboard.unknown",
+  "toggleVisible_standBreaksBlocks": false,
+  "toggleVisible_standMovesBeyondEffRange": false,
+  "toggleVisible_standPicksUpItems": false,
+  "tutorialEnabled": true,
+  "broadcasted": {
+    "standBreaksBlocks": true,
+    "standIdleRotRelative": "BODY",
+    "standMovesBeyondEffRange": true,
+    "standPicksUpItems": true,
+    "standSide": "LEFT",
+    "vampireGlowingEyes_tmp": false
+  }
+}

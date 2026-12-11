@@ -1,0 +1,15 @@
+{
+  "abilityIntervalMax": 40,
+  "abilityIntervalMin": 15,
+  "enableMobStands": true,
+  "holdReleaseMax": 50,
+  "holdReleaseMin": 30,
+  "livingArrowPotentialChance": 0.05,
+  "mobFlowChance": 0.05,
+  "mobSpawnAwakenChance": 0.0,
+  "mobStandAggroRange": 16.0,
+  "mobStandAi": true,
+  "mobStandChance": 0.25,
+  "mobStandsAggressive": true,
+  "useAllAbilities": true
+}

@@ -1,0 +1,10 @@
+﻿{
+    "rotp_rb.config.echoes":  "回音",
+    "rotp_rb.config.show_act_icons":  "回音 ACT 圖示",
+    "rotp_rb.config.show_unfinished_stands":  "顯示被隱藏的光碟",
+    "rotp_rb.config.title":  "回音",
+    "rotp_rb.config.show_hidden_discs":  "顯示被隱藏的光碟",
+    "rotp_rb.config.show_hidden_discs.tooltip":  "在創造模式替身光碟裡顯示被隱藏的替身光碟，例如心鎖。",
+    "rotp_rb.config.showHiddenDiscs":  "顯示被隱藏的光碟",
+    "rotp_rb.config.showHiddenDiscs.tooltip":  "在創造模式替身光碟裡顯示被隱藏的替身光碟，例如心鎖。"
+}

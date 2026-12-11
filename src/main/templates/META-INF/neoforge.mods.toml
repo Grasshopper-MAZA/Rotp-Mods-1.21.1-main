@@ -1,0 +1,52 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="GNU GPL v3.0"
+issueTrackerURL="https://github.com/Grasshopper/rotp_rb/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="grasshopper"
+description='''
+Gives ordinary mobs the powers that used to belong only to players.
+
+- Mobs awaken Stands (configurable chance, every skill unlocked, full combat AI).
+- Living mobs can awaken Hamon or Spin; undead mobs get Vampirism instead.
+- Every playable Stand in the registry can appear, including addon Stands.
+- Mob Stands / flow powers work from the in-game RotP config screen (Gameplay tab).
+- Any mob fights back when hit, passive animals included.
+
+Requires Ripples of the Past 0.4.0.1b+.
+'''
+logoFile="logo.png"
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[mixins]]
+config="${mod_id}.compat.mixins.json"
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="${neo_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="jojo_ripples"
+type="required"
+versionRange="[0.4,)"
+ordering="AFTER"
+side="BOTH"

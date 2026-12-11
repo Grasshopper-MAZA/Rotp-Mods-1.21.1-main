@@ -1,0 +1,10 @@
+﻿{
+    "rotp_rb.config.echoes":  "エコーズ",
+    "rotp_rb.config.show_act_icons":  "エコーズのアクトアイコン",
+    "rotp_rb.config.show_unfinished_stands":  "未完成のスタンドを表示",
+    "rotp_rb.config.title":  "エコーズ",
+    "rotp_rb.config.show_hidden_discs":  "Show hidden discs",
+    "rotp_rb.config.show_hidden_discs.tooltip":  "Shows hidden Stand discs, such as The Lock, in the creative tab.",
+    "rotp_rb.config.showHiddenDiscs":  "Show hidden discs",
+    "rotp_rb.config.showHiddenDiscs.tooltip":  "Shows hidden Stand discs, such as The Lock, in the creative tab."
+}

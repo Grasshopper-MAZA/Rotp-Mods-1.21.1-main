@@ -1,0 +1,1 @@
+{ "required": false, "minVersion": "0.8.5", "package": "com.grasshopper.rotp_rb.mixin.compat", "compatibilityLevel": "JAVA_21", "refmap": "rotp_rb.refmap.json", "mixins": [ "HermitPurpleEmperorGuardMixin", "TuskMobActMixin" ], "injectors": { "defaultRequire": 1 } }
